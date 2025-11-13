@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PW</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #111;
+            color: #eee;
+            margin: 0;
+        }
+
+        h1 {
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            font-size: 2em;
+        }
+
+        .cor-vermelho {
+            background-color: #C90000;
+        }
+
+        .cor-preta {
+            background-color: #000000;
+        }
+
+        .cabeçalho {
+            background-color: #000000;
+            color: #ffffff;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.2em;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            display: flex;
+            justify-content: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #fff;
+            background-color: #333;
+            padding: 12px 20px;
+            margin: 0 12px;
+            border-radius: 5px;
+            border: 1px solid #C90000;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+
+        nav a:hover {
+            background-color: #C90000;
+            color: #fff;
+            transform: scale(1.05);
+        }
+
+        .content {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: #222;
+            border-radius: 10px;
+            line-height: 1.6;
+        }
+
+        .content h2 {
+            font-size: 1.5em;
+            color: #ff4444;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            font-size: 1em;
+            color: #ccc;
+            margin: 5px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #C90000;
+            color: #ffffff;
+            margin-top: 40px;
+        }
+
+        #scrollTopBtn {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: none;
+            background-color: #CB4335;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            cursor: pointer;
+            border-radius: 5px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: background-color 0.3s, transform 0.3s;
+        }
+
+        #scrollTopBtn:hover {
+            background-color: #C90000;
+            transform: scale(1.1);
+        }
+
+        .letra a {
+            color: #7b241c;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <h1 class="cor-vermelho">Programação na Web</h1>
+    <nav>
+        <a href="./DD.html" target="_blank">DD</a>
+        <a href="./tpa.html" target="_blank">TPA</a>
+        <a href="./FI.html" target="_blank">FI</a>
+        <a href="./" target="_blank">HOME</a>
+    </nav>
+
+    <div class="content">
+        <h2 class="letra"><a href="#">A</a></h2>
+        <p>Atributo: Informação adicional em uma tag HTML que modifica seu comportamento.</p>
+        <p>Exemplo: &lt;a href="https://example.com"&gt;</a></p>
+        <p>Alt (atributo): Define um texto alternativo para imagens, útil para acessibilidade e SEO.</p>
+
+        <h2 class="letra"><a href="#">B</a></h2>
+        <p>Body: Elemento &lt;body&gt;, onde fica o conteúdo visível da página HTML.</p>
+        <p>Break Line (&lt;br&gt;): Tag para quebrar linha dentro de um texto.</p>
+
+        <h2 class="letra"><a href="#">C</a></h2>
+        <p>CSS (Cascading Style Sheets): Linguagem usada para estilizar elementos HTML.</p>
+        <p>Class (atributo): Define uma ou mais classes para um elemento, útil para estilização com CSS e manipulação com JavaScript.</p>
+
+        <h2 class="letra"><a href="#">D</a></h2>
+        <p>DOCTYPE: Declaração que informa ao navegador a versão do HTML usada no documento.</p>
+        <p>Div: Elemento &lt;div&gt; usado para agrupar e estruturar conteúdo.</p>
+
+        <h2 class="letra"><a href="#">E</a></h2>
+        <p>Elemento: Estrutura completa de uma tag HTML, incluindo abertura, conteúdo e fechamento, se aplicável.</p>
+        <p>Em (ênfase): Tag &lt;em&gt; para destacar um texto em itálico.</p>
+
+        <h2 class="letra"><a href="#">F</a></h2>
+        <p>Formulário: Conjunto de elementos HTML (&lt;form&gt;, &lt;input&gt;, &lt;button&gt;) usados para entrada de dados do usuário.</p>
+
+        <h2 class="letra"><a href="#">H</a></h2>
+        <p>Head: Seção &lt;head&gt; do HTML que contém metadados, links para CSS, scripts e título da página.</p>
+        <p>Header: Elemento &lt;header&gt; usado para cabeçalhos de páginas ou seções.</p>
+        <p>Hiperlink: Criado com a tag &lt;a&gt;, permite navegar para outras páginas.</p>
+
+        <h2 class="letra"><a href="#">I</a></h2>
+        <p>ID (atributo): Identificador único para um elemento HTML.</p>
+        <p>Iframe: Elemento &lt;iframe&gt; usado para incorporar páginas dentro de outras páginas.</p>
+        <p>Imagem: Elemento &lt;img&gt; usado para exibir imagens.</p>
+
+        <h2 class="letra"><a href="#">L</a></h2>
+        <p>Lista Ordenada (&lt;ol&gt;): Lista numerada.</p>
+        <p>Lista Não Ordenada (&lt;ul&gt;): Lista com marcadores.</p>
+
+        <h2 class="letra"><a href="#">M</a></h2>
+        <p>Meta: Elemento &lt;meta&gt; usado para metadados, como codificação e SEO.</p>
+
+        <h2 class="letra"><a href="#">N</a></h2>
+        <p>Nav: Elemento &lt;nav&gt; usado para menus de navegação.</p>
+
+        <h2 class="letra"><a href="#">P</a></h2>
+        <p>Parágrafo (&lt;p&gt;): Tag para estruturar textos.</p>
+        <p>Placeholder: Atributo usado em &lt;input&gt; para exibir um texto de dica dentro do campo.</p>
+
+        <h2 class="letra"><a href="#">S</a></h2>
+        <p>Section: Elemento &lt;section&gt; usado para dividir seções do conteúdo.</p>
+        <p>Span: Elemento &lt;span&gt; usado para estilizar partes específicas do texto.</p>
+
+        <h2 class="letra"><a href="#">T</a></h2>
+        <p>Tabela: Criada com &lt;table&gt;, &lt;tr&gt; (linha), &lt;td&gt; (célula).</p>
+        <p>Title: Define o título da página (exibido na aba do navegador).</p>
+        <p>Tags: Marcadores HTML, como &lt;h1&gt;, &lt;p&gt;, &lt;a&gt;.</p>
+
+        <h2 class="letra"><a href="#">U</a></h2>
+        <p>URL (Uniform Resource Locator): Endereço de um recurso na web.</p>
+
+    </div>
+
+    <footer>
+        Docente: Carlos Fábio Martins Cruz
+    </footer>
+
+    <button id="scrollTopBtn" onclick="scrollToTop()">↑ Topo</button>
+
+    <script>
+        let scrollButton = document.getElementById("scrollTopBtn");
+
+        window.onscroll = function() {
+            if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+                scrollButton.style.display = "block";
+            } else {
+                scrollButton.style.display = "none";
+            }
+        };
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: "smooth" });
+        }
+    </script>
+</body>
+</html>
